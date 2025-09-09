@@ -1,0 +1,30 @@
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         version="3.1">
+ 
+    <servlet>
+<servlet-name>ReservaServlet</servlet-name>
+<servlet-class>servlets.ReservaServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>ReservaServlet</servlet-name>
+<url-pattern>/reserva</url-pattern>
+</servlet-mapping>
+ 
+    <servlet>
+<servlet-name>ListaServlet</servlet-name>
+<servlet-class>servlets.ListadoServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>ListaServlet</servlet-name>
+<url-pattern>/listaReservas</url-pattern>
+</servlet-mapping>
+ 
+    <servlet>
+<servlet-name>EliminarServlet</servlet-name>
+<servlet-class>servlets.EliminarServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>EliminarServlet</servlet-name>
+<url-pattern>/eliminarReserva</url-pattern>
+</servlet-mapping>
+</web-app>

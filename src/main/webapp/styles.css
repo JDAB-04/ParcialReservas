@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #f0f4f8, #d9e6f6);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: black;
+}
+
+h1 {
+    margin-top: 40px;
+    color: #2c3e50;
+    font-size: 2.2rem;
+}
+
+.contenedor-form {
+    background: #ffffff;
+    width: 420px;
+    margin: 40px auto 10px;
+    
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+    color: #34495e;
+}
+
+form input, form select {
+    width: 95%;
+    padding: 12px;
+    border: 1px solid #bdc3c7;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 15px;
+    transition: border 0.3s;
+}
+
+form input:focus, form select:focus {
+    border-color: #2980b9;
+    outline: none;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background: #2980b9;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+form button:hover {
+    background: #1f6391;
+}
+
+.mensaje-error {
+    color: #c0392b;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.mensaje-exito {
+    color: #27ae60;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.detalle-reserva {
+    background: #ecf9f1;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.tabla-reservas {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-size: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.tabla-reservas th {
+    background: #2980b9;
+    color: white;
+    padding: 12px;
+}
+
+.tabla-reservas td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-reservas tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.tabla-reservas tr:hover {
+    background: #eaf4fb;
+}
+
+.btn-eliminar {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-eliminar:hover {
+    background: #c0392b;
+}
+
+.link-volver {
+    display: inline-block;
+    margin-top: 8px;
+    color: #2980b9;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.link-volver:hover {
+    text-decoration: underline;
+}
